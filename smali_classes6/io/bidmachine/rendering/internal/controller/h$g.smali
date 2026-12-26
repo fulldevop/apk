@@ -1,0 +1,114 @@
+.class final Lio/bidmachine/rendering/internal/controller/h$g;
+.super Lio/bidmachine/rendering/internal/u;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lio/bidmachine/rendering/internal/controller/h;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x12
+    name = "g"
+.end annotation
+
+
+# instance fields
+.field final synthetic c:Lio/bidmachine/rendering/internal/controller/h;
+
+
+# direct methods
+.method public constructor <init>(Lio/bidmachine/rendering/internal/controller/h;Lio/bidmachine/rendering/internal/event/b;)V
+    .locals 1
+
+    const-string v0, "eventCallback"
+
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 1
+    iput-object p1, p0, Lio/bidmachine/rendering/internal/controller/h$g;->c:Lio/bidmachine/rendering/internal/controller/h;
+
+    invoke-direct {p0, p2}, Lio/bidmachine/rendering/internal/u;-><init>(Lio/bidmachine/rendering/internal/event/b;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public a()V
+    .locals 1
+
+    .line 2
+    iget-object v0, p0, Lio/bidmachine/rendering/internal/controller/h$g;->c:Lio/bidmachine/rendering/internal/controller/h;
+
+    invoke-virtual {v0}, Lio/bidmachine/rendering/internal/controller/h;->n()Lio/bidmachine/rendering/internal/controller/g;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_0
+
+    invoke-interface {v0}, Lio/bidmachine/rendering/internal/controller/g;->a()V
+
+    :cond_0
+    return-void
+.end method
+
+.method public a(Ljava/lang/Integer;)V
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Lio/bidmachine/rendering/internal/u;->n()Lio/bidmachine/rendering/internal/event/b;
+
+    move-result-object v0
+
+    invoke-interface {v0, p1}, Lio/bidmachine/rendering/internal/event/b;->a(Ljava/lang/Integer;)V
+
+    return-void
+.end method
+
+.method public b(Ljava/lang/Integer;)V
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Lio/bidmachine/rendering/internal/u;->n()Lio/bidmachine/rendering/internal/event/b;
+
+    move-result-object v0
+
+    invoke-interface {v0, p1}, Lio/bidmachine/rendering/internal/event/b;->b(Ljava/lang/Integer;)V
+
+    return-void
+.end method
+
+.method public d()V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lio/bidmachine/rendering/internal/controller/h$g;->c:Lio/bidmachine/rendering/internal/controller/h;
+
+    invoke-virtual {v0}, Lio/bidmachine/rendering/internal/controller/h;->n()Lio/bidmachine/rendering/internal/controller/g;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_0
+
+    invoke-interface {v0}, Lio/bidmachine/rendering/internal/controller/g;->d()V
+
+    :cond_0
+    return-void
+.end method
+
+.method public o()Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Lio/bidmachine/rendering/internal/u;->n()Lio/bidmachine/rendering/internal/event/b;
+
+    move-result-object v0
+
+    invoke-interface {v0}, Lio/bidmachine/rendering/internal/event/b;->g()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method

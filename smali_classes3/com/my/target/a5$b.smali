@@ -1,0 +1,59 @@
+.class public Lcom/my/target/a5$b;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/my/target/d$a;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/my/target/a5;->a(Lcom/my/target/b;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field public final synthetic a:Lcom/my/target/b;
+
+.field public final synthetic b:Lcom/my/target/a5;
+
+
+# direct methods
+.method public constructor <init>(Lcom/my/target/a5;Lcom/my/target/b;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/my/target/a5$b;->b:Lcom/my/target/a5;
+
+    iput-object p2, p0, Lcom/my/target/a5$b;->a:Lcom/my/target/b;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public a(Landroid/content/Context;)V
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lcom/my/target/a5$b;->b:Lcom/my/target/a5;
+
+    iget-object v0, v0, Lcom/my/target/a5;->m:Lcom/my/target/l5$a;
+
+    if-eqz v0, :cond_0
+
+    .line 3
+    iget-object v1, p0, Lcom/my/target/a5$b;->a:Lcom/my/target/b;
+
+    invoke-interface {v0, v1, p1}, Lcom/my/target/b5$a;->a(Lcom/my/target/b;Landroid/content/Context;)V
+
+    :cond_0
+    return-void
+.end method

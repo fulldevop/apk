@@ -1,0 +1,707 @@
+!!brut.androlib.meta.MetaInfo
+apkFileName: shs_mode_2.103.8.apk
+compressionType: false
+doNotCompress:
+- resources.arsc
+- res/anim/abc_fade_in.xml
+- res/anim/abc_fade_out.xml
+- res/anim/abc_grow_fade_in_from_bottom.xml
+- res/anim/abc_popup_enter.xml
+- res/anim/abc_popup_exit.xml
+- res/anim/abc_shrink_fade_out_from_bottom.xml
+- res/anim/abc_slide_in_bottom.xml
+- res/anim/abc_slide_in_top.xml
+- res/anim/abc_slide_out_bottom.xml
+- res/anim/abc_slide_out_top.xml
+- res/anim/abc_tooltip_enter.xml
+- res/anim/abc_tooltip_exit.xml
+- res/anim/bm_bottom_sheet_slide_in.xml
+- res/anim/bm_bottom_sheet_slide_out.xml
+- res/anim/btn_checkbox_to_checked_box_inner_merged_animation.xml
+- res/anim/btn_checkbox_to_checked_box_outer_merged_animation.xml
+- res/anim/btn_checkbox_to_checked_icon_null_animation.xml
+- res/anim/btn_checkbox_to_unchecked_box_inner_merged_animation.xml
+- res/anim/btn_checkbox_to_unchecked_check_path_merged_animation.xml
+- res/anim/btn_checkbox_to_unchecked_icon_null_animation.xml
+- res/anim/btn_radio_to_off_mtrl_dot_group_animation.xml
+- res/anim/btn_radio_to_off_mtrl_ring_outer_animation.xml
+- res/anim/btn_radio_to_off_mtrl_ring_outer_path_animation.xml
+- res/anim/btn_radio_to_on_mtrl_dot_group_animation.xml
+- res/anim/btn_radio_to_on_mtrl_ring_outer_animation.xml
+- res/anim/btn_radio_to_on_mtrl_ring_outer_path_animation.xml
+- res/anim/fragment_fast_out_extra_slow_in.xml
+- res/anim/mbridge_reward_activity_open.xml
+- res/anim/mbridge_reward_activity_stay.xml
+- res/anim/monetization_ads_internal_bottom_adtune_dialog_animation_in.xml
+- res/anim/monetization_ads_internal_bottom_adtune_dialog_animation_out.xml
+- res/animator/fragment_close_enter.xml
+- res/animator/fragment_close_exit.xml
+- res/animator/fragment_fade_enter.xml
+- res/animator/fragment_fade_exit.xml
+- res/animator/fragment_open_enter.xml
+- res/animator/fragment_open_exit.xml
+- res/color/abc_background_cache_hint_selector_material_dark.xml
+- res/color/abc_background_cache_hint_selector_material_light.xml
+- res/color/abc_btn_colored_borderless_text_material.xml
+- res/color/abc_btn_colored_text_material.xml
+- res/color/abc_color_highlight_material.xml
+- res/color/abc_hint_foreground_material_dark.xml
+- res/color/abc_hint_foreground_material_light.xml
+- res/color/abc_primary_text_disable_only_material_dark.xml
+- res/color/abc_primary_text_disable_only_material_light.xml
+- res/color/abc_primary_text_material_dark.xml
+- res/color/abc_primary_text_material_light.xml
+- res/color/abc_search_url_text.xml
+- res/color/abc_secondary_text_material_dark.xml
+- res/color/abc_secondary_text_material_light.xml
+- res/color/abc_tint_btn_checkable.xml
+- res/color/abc_tint_default.xml
+- res/color/abc_tint_edittext.xml
+- res/color/abc_tint_seek_thumb.xml
+- res/color/abc_tint_spinner.xml
+- res/color/abc_tint_switch_track.xml
+- res/color/common_google_signin_btn_text_dark.xml
+- res/color/common_google_signin_btn_text_light.xml
+- res/color/common_google_signin_btn_tint.xml
+- res/color/com_facebook_button_text_color.xml
+- res/color/com_facebook_send_button_text_color.xml
+- res/color/mbridge_cm_feedback_rb_text_color_color_list.xml
+- res/color/switch_thumb_material_dark.xml
+- res/color/switch_thumb_material_light.xml
+- res/drawable/abc_action_bar_item_background_material.xml
+- res/drawable/abc_btn_borderless_material.xml
+- res/drawable/abc_btn_check_material.xml
+- res/drawable/abc_btn_check_material_anim.xml
+- res/drawable/abc_btn_colored_material.xml
+- res/drawable/abc_btn_default_mtrl_shape.xml
+- res/drawable/abc_btn_radio_material.xml
+- res/drawable/abc_btn_radio_material_anim.xml
+- res/drawable/abc_cab_background_internal_bg.xml
+- res/drawable/abc_cab_background_top_material.xml
+- res/drawable/abc_control_background_material.xml
+- res/drawable/abc_dialog_material_background.xml
+- res/drawable/abc_edit_text_material.xml
+- res/drawable/abc_ic_ab_back_material.xml
+- res/drawable/abc_ic_arrow_drop_right_black_24dp.xml
+- res/drawable/abc_ic_clear_material.xml
+- res/drawable/abc_ic_go_search_api_material.xml
+- res/drawable/abc_ic_menu_copy_mtrl_am_alpha.xml
+- res/drawable/abc_ic_menu_cut_mtrl_alpha.xml
+- res/drawable/abc_ic_menu_overflow_material.xml
+- res/drawable/abc_ic_menu_paste_mtrl_am_alpha.xml
+- res/drawable/abc_ic_menu_selectall_mtrl_alpha.xml
+- res/drawable/abc_ic_menu_share_mtrl_alpha.xml
+- res/drawable/abc_ic_search_api_material.xml
+- res/drawable/abc_ic_voice_search_api_material.xml
+- res/drawable/abc_item_background_holo_dark.xml
+- res/drawable/abc_item_background_holo_light.xml
+- res/drawable/abc_list_divider_material.xml
+- res/drawable/abc_list_selector_background_transition_holo_dark.xml
+- res/drawable/abc_list_selector_background_transition_holo_light.xml
+- res/drawable/abc_list_selector_holo_dark.xml
+- res/drawable/abc_list_selector_holo_light.xml
+- res/drawable/abc_ratingbar_indicator_material.xml
+- res/drawable/abc_ratingbar_material.xml
+- res/drawable/abc_ratingbar_small_material.xml
+- res/drawable/abc_seekbar_thumb_material.xml
+- res/drawable/abc_seekbar_tick_mark_material.xml
+- res/drawable/abc_seekbar_track_material.xml
+- res/drawable/abc_spinner_textfield_background_material.xml
+- res/drawable/abc_star_black_48dp.xml
+- res/drawable/abc_star_half_black_48dp.xml
+- res/drawable/abc_switch_thumb_material.xml
+- res/drawable/abc_tab_indicator_material.xml
+- res/drawable/abc_textfield_search_material.xml
+- res/drawable/abc_text_cursor_material.xml
+- res/drawable/abc_vector_test.xml
+- res/drawable/bm_bg_privacy_button.xml
+- res/drawable/bm_bg_privacy_divider.xml
+- res/drawable/bm_bg_privacy_divider_small.xml
+- res/drawable/bm_bg_privacy_sheet.xml
+- res/drawable/bm_bg_ripple_circle.xml
+- res/drawable/bm_ic_close.xml
+- res/drawable/btn_checkbox_checked_mtrl.xml
+- res/drawable/btn_checkbox_checked_to_unchecked_mtrl_animation.xml
+- res/drawable/btn_checkbox_unchecked_mtrl.xml
+- res/drawable/btn_checkbox_unchecked_to_checked_mtrl_animation.xml
+- res/drawable/btn_radio_off_mtrl.xml
+- res/drawable/btn_radio_off_to_on_mtrl_animation.xml
+- res/drawable/btn_radio_on_mtrl.xml
+- res/drawable/btn_radio_on_to_off_mtrl_animation.xml
+- res/drawable/button_background.xml
+- res/drawable/common_google_signin_btn_icon_dark.xml
+- res/drawable/common_google_signin_btn_icon_dark_focused.xml
+- res/drawable/common_google_signin_btn_icon_dark_normal.xml
+- res/drawable/common_google_signin_btn_icon_disabled.xml
+- res/drawable/common_google_signin_btn_icon_light.xml
+- res/drawable/common_google_signin_btn_icon_light_focused.xml
+- res/drawable/common_google_signin_btn_icon_light_normal.xml
+- res/drawable/common_google_signin_btn_text_dark.xml
+- res/drawable/common_google_signin_btn_text_dark_focused.xml
+- res/drawable/common_google_signin_btn_text_dark_normal.xml
+- res/drawable/common_google_signin_btn_text_disabled.xml
+- res/drawable/common_google_signin_btn_text_light.xml
+- res/drawable/common_google_signin_btn_text_light_focused.xml
+- res/drawable/common_google_signin_btn_text_light_normal.xml
+- res/drawable/com_facebook_auth_dialog_background.xml
+- res/drawable/com_facebook_auth_dialog_cancel_background.xml
+- res/drawable/com_facebook_auth_dialog_header_background.xml
+- res/drawable/com_facebook_button_background.xml
+- res/drawable/com_facebook_button_icon.xml
+- res/drawable/com_facebook_button_like_background.xml
+- res/drawable/com_facebook_button_send_background.xml
+- res/drawable/com_facebook_favicon_blue.xml
+- res/drawable/com_facebook_send_button_icon.xml
+- res/drawable/cursor_drawable.xml
+- res/drawable/debug_panel_icon_arrow_back.xml
+- res/drawable/debug_panel_icon_arrow_navigate.xml
+- res/drawable/debug_panel_icon_button_background.xml
+- res/drawable/debug_panel_icon_error.xml
+- res/drawable/debug_panel_icon_share.xml
+- res/drawable/debug_panel_icon_success.xml
+- res/drawable/debug_panel_icon_warning.xml
+- res/drawable/debug_panel_item_action_button_background.xml
+- res/drawable/debug_panel_item_mediation_adapter_background.xml
+- res/drawable/debug_panel_item_mediation_adapter_icon_shape.xml
+- res/drawable/debug_panel_item_navigation_background.xml
+- res/drawable/div_button_background.xml
+- res/drawable/div_gallery_item_border.xml
+- res/drawable/error_counter_background.xml
+- res/drawable/exo_rounded_rectangle.xml
+- png
+- res/drawable/mbridge_cm_alertview_bg.xml
+- res/drawable/mbridge_cm_alertview_cancel_bg.xml
+- res/drawable/mbridge_cm_alertview_cancel_bg_nor.xml
+- res/drawable/mbridge_cm_alertview_cancel_bg_pressed.xml
+- res/drawable/mbridge_cm_alertview_confirm_bg.xml
+- res/drawable/mbridge_cm_alertview_confirm_bg_nor.xml
+- res/drawable/mbridge_cm_alertview_confirm_bg_pressed.xml
+- res/drawable/mbridge_cm_backward.xml
+- res/drawable/mbridge_cm_circle_50black.xml
+- res/drawable/mbridge_cm_exits.xml
+- res/drawable/mbridge_cm_feedback_btn_bg.xml
+- res/drawable/mbridge_cm_feedback_choice_btn_bg.xml
+- res/drawable/mbridge_cm_feedback_choice_btn_bg_nor.xml
+- res/drawable/mbridge_cm_feedback_choice_btn_bg_pressed.xml
+- res/drawable/mbridge_cm_feedback_dialog_view_bg.xml
+- res/drawable/mbridge_cm_feedback_dialog_view_btn_bg.xml
+- res/drawable/mbridge_cm_forward.xml
+- res/drawable/mbridge_cm_progress_drawable.xml
+- res/drawable/mbridge_cm_refresh.xml
+- res/drawable/mbridge_cta_bg.xml
+- res/drawable/mbridge_interstitial_over.xml
+- res/drawable/mbridge_nativex_cta_por_nor.xml
+- res/drawable/mbridge_nativex_cta_por_pre.xml
+- res/drawable/mbridge_nativex_fullview_background.xml
+- res/drawable/mbridge_nativex_full_land_close.xml
+- res/drawable/mbridge_nativex_full_protial_close.xml
+- res/drawable/mbridge_nativex_play_bg.xml
+- res/drawable/mbridge_nativex_play_progress.xml
+- res/drawable/mbridge_nativex_sound_animation.xml
+- res/drawable/mbridge_nativex_sound_bg.xml
+- res/drawable/mbridge_native_bg_loading_camera.xml
+- res/drawable/mbridge_order_layout_list_bg.xml
+- res/drawable/mbridge_reward_end_card_shape_bg.xml
+- res/drawable/mbridge_reward_end_close_shape_oval.xml
+- res/drawable/mbridge_reward_end_shape_oval.xml
+- res/drawable/mbridge_reward_more_offer_default_bg.xml
+- res/drawable/mbridge_reward_shape_choice.xml
+- res/drawable/mbridge_reward_shape_choice_rl.xml
+- res/drawable/mbridge_reward_shape_end_pager.xml
+- res/drawable/mbridge_reward_shape_mf_selector.xml
+- res/drawable/mbridge_reward_shape_mof_like_normal.xml
+- res/drawable/mbridge_reward_shape_mof_like_pressed.xml
+- res/drawable/mbridge_reward_shape_order.xml
+- res/drawable/mbridge_reward_shape_order_history.xml
+- res/drawable/mbridge_reward_shape_progress.xml
+- res/drawable/mbridge_reward_shape_videoend_buttonbg.xml
+- res/drawable/mbridge_reward_video_progressbar_bg.xml
+- res/drawable/mbridge_reward_video_progress_bg.xml
+- res/drawable/mbridge_reward_video_time_count_num_bg.xml
+- res/drawable/mbridge_shape_btn.xml
+- res/drawable/mbridge_shape_corners_bg.xml
+- res/drawable/mbridge_shape_line.xml
+- res/drawable/mbridge_shape_splash_circle_14.xml
+- res/drawable/mbridge_shape_splash_corners_14.xml
+- res/drawable/mbridge_shape_splash_rightbottom_corners_10.xml
+- res/drawable/mbridge_splash_button_bg_gray.xml
+- res/drawable/mbridge_splash_button_bg_gray_55.xml
+- res/drawable/mbridge_splash_button_bg_green.xml
+- res/drawable/mbridge_splash_close_bg.xml
+- res/drawable/monetization_ads_instream_internal_advertiser.xml
+- res/drawable/monetization_ads_instream_internal_advertiser_social.xml
+- res/drawable/monetization_ads_instream_internal_click_button.xml
+- res/drawable/monetization_ads_instream_internal_progress_display.xml
+- res/drawable/monetization_ads_instream_internal_progress_display_v2.xml
+- res/drawable/monetization_ads_instream_internal_skip.xml
+- res/drawable/monetization_ads_instream_internal_skip_focused.xml
+- res/drawable/monetization_ads_instream_internal_skip_unfocused.xml
+- res/drawable/monetization_ads_internal_adtune_control_shape.xml
+- res/drawable/monetization_ads_internal_adtune_webview_container_shape.xml
+- res/drawable/monetization_ads_internal_adtune_white.xml
+- res/drawable/monetization_ads_internal_call_to_action_background.xml
+- res/drawable/monetization_ads_internal_call_to_action_background_dark.xml
+- res/drawable/monetization_ads_internal_call_to_action_background_light.xml
+- res/drawable/monetization_ads_internal_call_to_action_background_shape_blue.xml
+- res/drawable/monetization_ads_internal_call_to_action_blue_solid_background.xml
+- res/drawable/monetization_ads_internal_call_to_action_blue_stroke_background.xml
+- res/drawable/monetization_ads_internal_call_to_action_gradient_yellow_background.xml
+- res/drawable/monetization_ads_internal_circular_close_progress.xml
+- res/drawable/monetization_ads_internal_close_light.xml
+- res/drawable/monetization_ads_internal_controls_background.xml
+- res/drawable/monetization_ads_internal_default_adtune_feedback_icon.xml
+- res/drawable/monetization_ads_internal_feed_progress.xml
+- res/drawable/monetization_ads_internal_fullscreen_content_v1_close_disabled.xml
+- res/drawable/monetization_ads_internal_fullscreen_content_v1_close_enabled.xml
+- res/drawable/monetization_ads_internal_google_play_icon_white.xml
+- res/drawable/monetization_ads_internal_icon_empty.xml
+- res/drawable/monetization_ads_internal_icon_grey_solid_background_small_corners.xml
+- res/drawable/monetization_ads_internal_ic_close_gray.xml
+- res/drawable/monetization_ads_internal_ic_sound_off_app_install.xml
+- res/drawable/monetization_ads_internal_ic_sound_off_default.xml
+- res/drawable/monetization_ads_internal_ic_sound_off_default_focused.xml
+- res/drawable/monetization_ads_internal_ic_sound_off_default_unfocused.xml
+- res/drawable/monetization_ads_internal_ic_sound_on_app_install.xml
+- res/drawable/monetization_ads_internal_ic_sound_on_default.xml
+- res/drawable/monetization_ads_internal_ic_sound_on_default_focused.xml
+- res/drawable/monetization_ads_internal_ic_sound_on_default_unfocused.xml
+- res/drawable/monetization_ads_internal_instream_adtune_control_v2.xml
+- res/drawable/monetization_ads_internal_instream_adtune_control_v2_focused.xml
+- res/drawable/monetization_ads_internal_instream_adtune_control_v2_unfocused.xml
+- res/drawable/monetization_ads_internal_instream_advertiser_block_background.xml
+- res/drawable/monetization_ads_internal_instream_advertiser_block_background_focused.xml
+- res/drawable/monetization_ads_internal_instream_advertiser_block_background_unfocused.xml
+- res/drawable/monetization_ads_internal_instream_call_to_action_background.xml
+- res/drawable/monetization_ads_internal_instream_ic_sound_off_v2.xml
+- res/drawable/monetization_ads_internal_instream_ic_sound_on_v2.xml
+- res/drawable/monetization_ads_internal_instream_skip_arrow.xml
+- res/drawable/monetization_ads_internal_landscape_close_button.xml
+- res/drawable/monetization_ads_internal_multibanner_left_button_icon.xml
+- res/drawable/monetization_ads_internal_multibanner_right_button_icon.xml
+- res/drawable/monetization_ads_internal_mute_checkable_app_install.xml
+- res/drawable/monetization_ads_internal_mute_checkable_default.xml
+- res/drawable/monetization_ads_internal_mute_checkable_fullscreen_content_v1.xml
+- res/drawable/monetization_ads_internal_qrcode_container_background.xml
+- res/drawable/monetization_ads_internal_qrcode_view_background.xml
+- res/drawable/monetization_ads_internal_rating_bar.xml
+- res/drawable/monetization_ads_internal_rewarded_close.xml
+- res/drawable/monetization_ads_internal_rewarded_close_verification_background.xml
+- res/drawable/monetization_ads_internal_rewarded_close_verification_button_close_background.xml
+- res/drawable/monetization_ads_internal_rewarded_close_verification_button_dismiss_background.xml
+- res/drawable/monetization_ads_internal_rewarded_close_with_padding.xml
+- res/drawable/monetization_ads_internal_rewarded_feedback.xml
+- res/drawable/monetization_ads_internal_rewarded_feedback_with_padding.xml
+- res/drawable/monetization_ads_internal_rewarded_timer_background.xml
+- res/drawable/monetization_ads_internal_sponsored_container_background.xml
+- res/drawable/monetization_ads_internal_star_black.xml
+- res/drawable/monetization_ads_internal_star_half_black.xml
+- res/drawable/monetization_ads_mediation_api_feedback_icon.xml
+- res/drawable/monetization_ads_video_progress_bar_background.xml
+- res/drawable/native_animation_background.xml
+- res/drawable/neutral_counter_background.xml
+- res/drawable/notification_action_background.xml
+- res/drawable/notification_bg.xml
+- res/drawable/notification_bg_low.xml
+- res/drawable/notification_icon_background.xml
+- res/drawable/notification_tile_bg.xml
+- res/drawable/table_cell_background.xml
+- res/drawable/test_level_drawable.xml
+- res/drawable/tooltip_frame_dark.xml
+- res/drawable/tooltip_frame_light.xml
+- res/drawable/warning_counter_background.xml
+- res/drawable/warning_error_counter_background.xml
+- res/drawable-anydpi/exo_edit_mode_logo.xml
+- res/drawable-anydpi/exo_icon_fastforward.xml
+- res/drawable-anydpi/exo_icon_fullscreen_enter.xml
+- res/drawable-anydpi/exo_icon_fullscreen_exit.xml
+- res/drawable-anydpi/exo_icon_next.xml
+- res/drawable-anydpi/exo_icon_pause.xml
+- res/drawable-anydpi/exo_icon_play.xml
+- res/drawable-anydpi/exo_icon_previous.xml
+- res/drawable-anydpi/exo_icon_repeat_all.xml
+- res/drawable-anydpi/exo_icon_repeat_off.xml
+- res/drawable-anydpi/exo_icon_repeat_one.xml
+- res/drawable-anydpi/exo_icon_rewind.xml
+- res/drawable-anydpi/exo_icon_shuffle_off.xml
+- res/drawable-anydpi/exo_icon_shuffle_on.xml
+- res/drawable-anydpi/exo_icon_stop.xml
+- res/drawable-anydpi/exo_ic_audiotrack.xml
+- res/drawable-anydpi/exo_ic_check.xml
+- res/drawable-anydpi/exo_ic_chevron_left.xml
+- res/drawable-anydpi/exo_ic_chevron_right.xml
+- res/drawable-anydpi/exo_ic_default_album_image.xml
+- res/drawable-anydpi/exo_ic_forward.xml
+- res/drawable-anydpi/exo_ic_fullscreen_enter.xml
+- res/drawable-anydpi/exo_ic_fullscreen_exit.xml
+- res/drawable-anydpi/exo_ic_pause_circle_filled.xml
+- res/drawable-anydpi/exo_ic_play_circle_filled.xml
+- res/drawable-anydpi/exo_ic_rewind.xml
+- res/drawable-anydpi/exo_ic_settings.xml
+- res/drawable-anydpi/exo_ic_skip_next.xml
+- res/drawable-anydpi/exo_ic_skip_previous.xml
+- res/drawable-anydpi/exo_ic_speed.xml
+- res/drawable-anydpi/exo_ic_subtitle_off.xml
+- res/drawable-anydpi/exo_ic_subtitle_on.xml
+- res/drawable-anydpi/ic_call_answer.xml
+- res/drawable-anydpi/ic_call_answer_low.xml
+- res/drawable-anydpi/ic_call_answer_video.xml
+- res/drawable-anydpi/ic_call_answer_video_low.xml
+- res/drawable-anydpi/ic_call_decline.xml
+- res/drawable-anydpi/ic_call_decline_low.xml
+- res/drawable-anydpi/monetization_ads_internal_fullscreen_content_v1_background_tile.xml
+- res/drawable-anydpi/monetization_ads_internal_instream_ic_sound_off_v2_focused.xml
+- res/drawable-anydpi/monetization_ads_internal_instream_ic_sound_on_v2_focused.xml
+- res/drawable-anydpi/monetization_ads_internal_instream_trademark_icon.xml
+- res/drawable-en/monetization_ads_instream_internal_click_button.xml
+- res/drawable-en/monetization_ads_instream_internal_skip_focused.xml
+- res/drawable-en/monetization_ads_instream_internal_skip_unfocused.xml
+- res/drawable-hdpi/monetization_ads_internal_ic_sound_off_fullscreen_content_v1.webp
+- res/drawable-hdpi/monetization_ads_internal_ic_sound_off_fullscreen_content_v2.webp
+- res/drawable-hdpi/monetization_ads_internal_ic_sound_on_fullscreen_content_v1.webp
+- res/drawable-hdpi/monetization_ads_internal_ic_sound_on_fullscreen_content_v2.webp
+- res/drawable-hdpi/monetization_ads_internal_star_black_16dp.webp
+- res/drawable-hdpi/monetization_ads_internal_star_half_black_16dp.webp
+- res/drawable-hdpi/monetization_ads_video_ic_replay.webp
+- res/drawable-mdpi/monetization_ads_internal_ic_sound_off_fullscreen_content_v1.webp
+- res/drawable-mdpi/monetization_ads_internal_ic_sound_off_fullscreen_content_v2.webp
+- res/drawable-mdpi/monetization_ads_internal_ic_sound_on_fullscreen_content_v1.webp
+- res/drawable-mdpi/monetization_ads_internal_ic_sound_on_fullscreen_content_v2.webp
+- res/drawable-mdpi/monetization_ads_internal_star_black_16dp.webp
+- res/drawable-mdpi/monetization_ads_internal_star_half_black_16dp.webp
+- res/drawable-mdpi/monetization_ads_video_ic_replay.webp
+- res/drawable-tr/monetization_ads_instream_internal_click_button.xml
+- res/drawable-tr/monetization_ads_instream_internal_skip_focused.xml
+- res/drawable-tr/monetization_ads_instream_internal_skip_unfocused.xml
+- res/drawable-watch/abc_dialog_material_background.xml
+- res/drawable-watch/common_google_signin_btn_text_dark_normal.xml
+- res/drawable-watch/common_google_signin_btn_text_disabled.xml
+- res/drawable-watch/common_google_signin_btn_text_light_normal.xml
+- res/drawable-xhdpi/monetization_ads_internal_ic_sound_off_fullscreen_content_v1.webp
+- res/drawable-xhdpi/monetization_ads_internal_ic_sound_off_fullscreen_content_v2.webp
+- res/drawable-xhdpi/monetization_ads_internal_ic_sound_on_fullscreen_content_v1.webp
+- res/drawable-xhdpi/monetization_ads_internal_ic_sound_on_fullscreen_content_v2.webp
+- res/drawable-xhdpi/monetization_ads_internal_star_black_16dp.webp
+- res/drawable-xhdpi/monetization_ads_internal_star_half_black_16dp.webp
+- res/drawable-xhdpi/monetization_ads_video_ic_replay.webp
+- res/drawable-xxhdpi/monetization_ads_internal_ic_sound_off_fullscreen_content_v1.webp
+- res/drawable-xxhdpi/monetization_ads_internal_ic_sound_off_fullscreen_content_v2.webp
+- res/drawable-xxhdpi/monetization_ads_internal_ic_sound_on_fullscreen_content_v1.webp
+- res/drawable-xxhdpi/monetization_ads_internal_ic_sound_on_fullscreen_content_v2.webp
+- res/drawable-xxhdpi/monetization_ads_internal_star_black_16dp.webp
+- res/drawable-xxhdpi/monetization_ads_internal_star_half_black_16dp.webp
+- res/drawable-xxhdpi/monetization_ads_video_ic_replay.webp
+- res/drawable-xxxhdpi/monetization_ads_internal_star_black_16dp.webp
+- res/drawable-xxxhdpi/monetization_ads_internal_star_half_black_16dp.webp
+- res/font/monetization_ads_internal_font_bold.xml
+- res/font/monetization_ads_internal_font_light.xml
+- res/font/monetization_ads_internal_font_medium.xml
+- res/font/monetization_ads_internal_font_regular.xml
+- res/interpolator/btn_checkbox_checked_mtrl_animation_interpolator_0.xml
+- res/interpolator/btn_checkbox_checked_mtrl_animation_interpolator_1.xml
+- res/interpolator/btn_checkbox_unchecked_mtrl_animation_interpolator_0.xml
+- res/interpolator/btn_checkbox_unchecked_mtrl_animation_interpolator_1.xml
+- res/interpolator/btn_radio_to_off_mtrl_animation_interpolator_0.xml
+- res/interpolator/btn_radio_to_on_mtrl_animation_interpolator_0.xml
+- res/interpolator/fast_out_slow_in.xml
+- res/layout/abc_action_bar_title_item.xml
+- res/layout/abc_action_bar_up_container.xml
+- res/layout/abc_action_menu_item_layout.xml
+- res/layout/abc_action_menu_layout.xml
+- res/layout/abc_action_mode_bar.xml
+- res/layout/abc_action_mode_close_item_material.xml
+- res/layout/abc_activity_chooser_view.xml
+- res/layout/abc_activity_chooser_view_list_item.xml
+- res/layout/abc_alert_dialog_button_bar_material.xml
+- res/layout/abc_alert_dialog_material.xml
+- res/layout/abc_alert_dialog_title_material.xml
+- res/layout/abc_cascading_menu_item_layout.xml
+- res/layout/abc_dialog_title_material.xml
+- res/layout/abc_expanded_menu_layout.xml
+- res/layout/abc_list_menu_item_checkbox.xml
+- res/layout/abc_list_menu_item_icon.xml
+- res/layout/abc_list_menu_item_layout.xml
+- res/layout/abc_list_menu_item_radio.xml
+- res/layout/abc_popup_menu_header_item_layout.xml
+- res/layout/abc_popup_menu_item_layout.xml
+- res/layout/abc_screen_content_include.xml
+- res/layout/abc_screen_simple.xml
+- res/layout/abc_screen_simple_overlay_action_mode.xml
+- res/layout/abc_screen_toolbar.xml
+- res/layout/abc_search_dropdown_item_icons_2line.xml
+- res/layout/abc_search_view.xml
+- res/layout/abc_select_dialog_material.xml
+- res/layout/abc_tooltip.xml
+- res/layout/activity_debug.xml
+- res/layout/bm_exo_legacy_player_control_view.xml
+- res/layout/bm_exo_list_divider.xml
+- res/layout/bm_exo_player_control_ffwd_button.xml
+- res/layout/bm_exo_player_control_rewind_button.xml
+- res/layout/bm_exo_player_control_view.xml
+- res/layout/bm_exo_player_view.xml
+- res/layout/bm_exo_styled_settings_list.xml
+- res/layout/bm_exo_styled_settings_list_item.xml
+- res/layout/bm_exo_styled_sub_settings_list_item.xml
+- res/layout/bm_exo_track_selection_dialog.xml
+- res/layout/bm_privacy_sheet.xml
+- res/layout/browser_actions_context_menu_page.xml
+- res/layout/browser_actions_context_menu_row.xml
+- res/layout/com_facebook_activity_layout.xml
+- res/layout/com_facebook_device_auth_dialog_fragment.xml
+- res/layout/com_facebook_login_fragment.xml
+- res/layout/com_facebook_smart_device_dialog_fragment.xml
+- res/layout/com_facebook_tooltip_bubble.xml
+- res/layout/custom_dialog.xml
+- res/layout/debug_panel_item_action_button.xml
+- res/layout/debug_panel_item_ad_unit.xml
+- res/layout/debug_panel_item_ad_units.xml
+- res/layout/debug_panel_item_divider.xml
+- res/layout/debug_panel_item_mediation_adapter.xml
+- res/layout/debug_panel_item_switch.xml
+- res/layout/debug_panel_toolbar.xml
+- res/layout/deubg_panel_item_header.xml
+- res/layout/deubg_panel_item_key_value.xml
+- res/layout/exo_player_control_ffwd_button.xml
+- res/layout/exo_player_control_rewind_button.xml
+- res/layout/ime_base_split_test_activity.xml
+- res/layout/ime_secondary_split_test_activity.xml
+- res/layout/loading_alert.xml
+- res/layout/mainlayout.xml
+- res/layout/mbridge_activity.xml
+- res/layout/mbridge_alertview_layout.xml
+- res/layout/mbridge_bt_container.xml
+- res/layout/mbridge_cm_alertview.xml
+- res/layout/mbridge_cm_feedbackview.xml
+- res/layout/mbridge_cm_feedback_notice_layout.xml
+- res/layout/mbridge_cm_loading_layout.xml
+- res/layout/mbridge_interstitial_activity.xml
+- res/layout/mbridge_more_offer_activity.xml
+- res/layout/mbridge_nativex_fullbasescreen.xml
+- res/layout/mbridge_nativex_fullscreen_top.xml
+- res/layout/mbridge_nativex_mbmediaview.xml
+- res/layout/mbridge_nativex_playerview.xml
+- res/layout/mbridge_order_layout_item.xml
+- res/layout/mbridge_order_layout_list_landscape.xml
+- res/layout/mbridge_order_layout_list_portrait.xml
+- res/layout/mbridge_playercommon_player_view.xml
+- res/layout/mbridge_reward_activity_video_templete.xml
+- res/layout/mbridge_reward_activity_video_templete_transparent.xml
+- res/layout/mbridge_reward_clickable_cta.xml
+- res/layout/mbridge_reward_endcard_h5.xml
+- res/layout/mbridge_reward_endcard_native_half_landscape.xml
+- res/layout/mbridge_reward_endcard_native_half_portrait.xml
+- res/layout/mbridge_reward_endcard_native_hor.xml
+- res/layout/mbridge_reward_endcard_native_land.xml
+- res/layout/mbridge_reward_endcard_vast.xml
+- res/layout/mbridge_reward_end_card_layout_landscape.xml
+- res/layout/mbridge_reward_end_card_layout_landscape_1302.xml
+- res/layout/mbridge_reward_end_card_layout_portrait.xml
+- res/layout/mbridge_reward_end_card_layout_portrait_1302.xml
+- res/layout/mbridge_reward_end_card_more_offer_item.xml
+- res/layout/mbridge_reward_layer_floor.xml
+- res/layout/mbridge_reward_layer_floor_302.xml
+- res/layout/mbridge_reward_layer_floor_5002010.xml
+- res/layout/mbridge_reward_layer_floor_802.xml
+- res/layout/mbridge_reward_layer_floor_902.xml
+- res/layout/mbridge_reward_layer_floor_904.xml
+- res/layout/mbridge_reward_layer_floor_bottom.xml
+- res/layout/mbridge_reward_layer_floor_half_portrait.xml
+- res/layout/mbridge_reward_more_offer_view.xml
+- res/layout/mbridge_reward_videoend_cover.xml
+- res/layout/mbridge_reward_videoview_item.xml
+- res/layout/mbridge_reward_view_tag_item.xml
+- res/layout/mbridge_same_choice_one_layout_landscape.xml
+- res/layout/mbridge_same_choice_one_layout_portrait.xml
+- res/layout/mbridge_splash_landscape.xml
+- res/layout/mbridge_splash_portrait.xml
+- res/layout/monetization_ads_feed_item.xml
+- res/layout/monetization_ads_feed_progressbar.xml
+- res/layout/monetization_ads_internal_adtune_container.xml
+- res/layout/monetization_ads_internal_divkit.xml
+- res/layout/monetization_ads_internal_instream_ctv_skin_landscape.xml
+- res/layout/monetization_ads_internal_instream_ctv_skin_portrait.xml
+- res/layout/monetization_ads_internal_instream_skin_v1.xml
+- res/layout/monetization_ads_internal_instream_skin_v2.xml
+- res/layout/monetization_ads_internal_instream_skin_v2_redesign.xml
+- res/layout/monetization_ads_internal_multibanner_controls.xml
+- res/layout/monetization_ads_internal_native_interstitial_close.xml
+- res/layout/monetization_ads_internal_native_interstitial_content.xml
+- res/layout/monetization_ads_internal_native_interstitial_landscape_horizontal_media.xml
+- res/layout/monetization_ads_internal_native_interstitial_landscape_sponsored_container.xml
+- res/layout/monetization_ads_internal_native_interstitial_landscape_vetrical_media.xml
+- res/layout/monetization_ads_internal_native_interstitial_portrait.xml
+- res/layout/monetization_ads_internal_native_rewarded_controls.xml
+- res/layout/monetization_ads_internal_native_rewarded_portrait.xml
+- res/layout/monetization_ads_internal_outstream_controls_default.xml
+- res/layout/native_share_custom_dialog_holder.xml
+- res/layout/native_share_grid_element.xml
+- res/layout/native_share_grid_view.xml
+- res/layout/notification_action.xml
+- res/layout/notification_action_tombstone.xml
+- res/layout/notification_media_action.xml
+- res/layout/notification_media_cancel_action.xml
+- res/layout/notification_template_big_media.xml
+- res/layout/notification_template_big_media_custom.xml
+- res/layout/notification_template_big_media_narrow.xml
+- res/layout/notification_template_big_media_narrow_custom.xml
+- res/layout/notification_template_custom_big.xml
+- res/layout/notification_template_icon_group.xml
+- res/layout/notification_template_lines_media.xml
+- res/layout/notification_template_media.xml
+- res/layout/notification_template_media_custom.xml
+- res/layout/notification_template_part_chronometer.xml
+- res/layout/notification_template_part_time.xml
+- res/layout/select_dialog_item_material.xml
+- res/layout/select_dialog_multichoice_material.xml
+- res/layout/select_dialog_singlechoice_material.xml
+- res/layout/support_simple_spinner_dropdown_item.xml
+- res/layout-watch/abc_alert_dialog_button_bar_material.xml
+- res/layout-watch/abc_alert_dialog_title_material.xml
+- res/mipmap-anydpi/app_icon.xml
+- res/raw/com_android_billingclient_heterodyne_info
+- res/raw/com_android_billingclient_registration_info.binarypb
+- res/raw/keep_cronet_api.xml
+- res/raw/monetization_ads_keep.xml
+- res/xml/com_android_billingclient_phenotype.xml
+- res/xml/debug_panel_file_paths.xml
+- assets/mbridge_download_dialog_view.xml
+- mp4
+- assets/rv_binddatas.xml
+- assets/UnityServicesProjectConfiguration.json
+- assets/aa/catalog.bin
+- assets/aa/catalog.hash
+- assets/aa/settings.json
+- assets/aa/AddressablesLink/link.xml
+- assets/bin/Data/RuntimeInitializeOnLoads.json
+- assets/bin/Data/ScriptingAssemblies.json
+- assets/bin/Data/unity_app_guid
+- assets/dexopt/baseline.prof
+- assets/dexopt/baseline.profm
+- assets/iads/controllerVersion
+- META-INF/androidx.activity_activity-ktx.version
+- META-INF/androidx.activity_activity.version
+- META-INF/androidx.annotation_annotation-experimental.version
+- META-INF/androidx.appcompat_appcompat-resources.version
+- META-INF/androidx.appcompat_appcompat.version
+- META-INF/androidx.asynclayoutinflater_asynclayoutinflater.version
+- META-INF/androidx.browser_browser.version
+- META-INF/androidx.cardview_cardview.version
+- META-INF/androidx.coordinatorlayout_coordinatorlayout.version
+- META-INF/androidx.core_core-ktx.version
+- META-INF/androidx.core_core.version
+- META-INF/androidx.cursoradapter_cursoradapter.version
+- META-INF/androidx.customview_customview-poolingcontainer.version
+- META-INF/androidx.customview_customview.version
+- META-INF/androidx.datastore_datastore.version
+- META-INF/androidx.documentfile_documentfile.version
+- META-INF/androidx.drawerlayout_drawerlayout.version
+- META-INF/androidx.emoji2_emoji2-views-helper.version
+- META-INF/androidx.emoji2_emoji2.version
+- META-INF/androidx.exifinterface_exifinterface.version
+- META-INF/androidx.fragment_fragment.version
+- META-INF/androidx.interpolator_interpolator.version
+- META-INF/androidx.legacy_legacy-support-core-ui.version
+- META-INF/androidx.legacy_legacy-support-core-utils.version
+- META-INF/androidx.legacy_legacy-support-v4.version
+- META-INF/androidx.loader_loader.version
+- META-INF/androidx.localbroadcastmanager_localbroadcastmanager.version
+- META-INF/androidx.media_media.version
+- META-INF/androidx.print_print.version
+- META-INF/androidx.profileinstaller_profileinstaller.version
+- META-INF/androidx.recyclerview_recyclerview.version
+- META-INF/androidx.room_room-runtime.version
+- META-INF/androidx.savedstate_savedstate-ktx.version
+- META-INF/androidx.savedstate_savedstate.version
+- META-INF/androidx.slidingpanelayout_slidingpanelayout.version
+- META-INF/androidx.sqlite_sqlite-framework.version
+- META-INF/androidx.sqlite_sqlite.version
+- META-INF/androidx.startup_startup-runtime.version
+- META-INF/androidx.swiperefreshlayout_swiperefreshlayout.version
+- META-INF/androidx.tracing_tracing.version
+- META-INF/androidx.transition_transition.version
+- META-INF/androidx.vectordrawable_vectordrawable-animated.version
+- META-INF/androidx.vectordrawable_vectordrawable.version
+- META-INF/androidx.versionedparcelable_versionedparcelable.version
+- META-INF/androidx.viewpager2_viewpager2.version
+- META-INF/androidx.viewpager_viewpager.version
+- META-INF/androidx.webkit_webkit.version
+- META-INF/androidx.work_work-runtime-ktx.version
+- META-INF/androidx.work_work-runtime.version
+- META-INF/com.android.games.engine.build_fingerprint
+- META-INF/kotlinx_coroutines_android.version
+- META-INF/kotlinx_coroutines_core.version
+- META-INF/version-control-info.textproto
+- META-INF/services/ru.ok.tracer.manifest.TracerLiteManifest
+isFrameworkApk: false
+packageInfo:
+  forcedPackageId: '127'
+  renameManifestPackage: null
+sdkInfo:
+  minSdkVersion: '26'
+  targetSdkVersion: '36'
+sharedLibrary: false
+sparseResources: false
+unknownFiles:
+  billing.properties: '8'
+  DebugProbesKt.bin: '0'
+  firebase-encoders-json.properties: '8'
+  firebase-encoders-proto.properties: '8'
+  firebase-encoders.properties: '8'
+  play-services-ads-identifier.properties: '8'
+  play-services-appset.properties: '8'
+  play-services-auth-api-phone.properties: '8'
+  play-services-auth-base.properties: '8'
+  play-services-auth.properties: '8'
+  play-services-base.properties: '8'
+  play-services-basement.properties: '8'
+  play-services-cronet.properties: '8'
+  play-services-drive.properties: '8'
+  play-services-games.properties: '8'
+  play-services-location.properties: '8'
+  play-services-nearby.properties: '8'
+  play-services-places-placereport.properties: '8'
+  play-services-tasks.properties: '8'
+  transport-api.properties: '8'
+  transport-backend-cct.properties: '8'
+  transport-runtime.properties: '8'
+  explorestack/protobuf/any.proto: '8'
+  explorestack/protobuf/api.proto: '8'
+  explorestack/protobuf/descriptor.proto: '8'
+  explorestack/protobuf/duration.proto: '8'
+  explorestack/protobuf/empty.proto: '8'
+  explorestack/protobuf/field_mask.proto: '8'
+  explorestack/protobuf/source_context.proto: '8'
+  explorestack/protobuf/struct.proto: '8'
+  explorestack/protobuf/timestamp.proto: '8'
+  explorestack/protobuf/type.proto: '8'
+  explorestack/protobuf/wrappers.proto: '8'
+  explorestack/protobuf/compiler/plugin.proto: '8'
+  google/protobuf/any.proto: '8'
+  google/protobuf/api.proto: '8'
+  google/protobuf/duration.proto: '8'
+  google/protobuf/empty.proto: '8'
+  google/protobuf/field_mask.proto: '8'
+  google/protobuf/source_context.proto: '8'
+  google/protobuf/struct.proto: '8'
+  google/protobuf/timestamp.proto: '8'
+  google/protobuf/type.proto: '8'
+  google/protobuf/wrappers.proto: '8'
+  okhttp3/internal/publicsuffix/NOTICE: '8'
+  okhttp3/internal/publicsuffix/publicsuffixes.gz: '0'
+  src/google/protobuf/any.proto: '8'
+  src/google/protobuf/api.proto: '8'
+  src/google/protobuf/duration.proto: '8'
+  src/google/protobuf/empty.proto: '8'
+  src/google/protobuf/field_mask.proto: '8'
+  src/google/protobuf/source_context.proto: '8'
+  src/google/protobuf/struct.proto: '8'
+  src/google/protobuf/timestamp.proto: '8'
+  src/google/protobuf/type.proto: '8'
+  src/google/protobuf/wrappers.proto: '8'
+usesFramework:
+  ids:
+  - 1
+  tag: null
+version: 2.5.0-dirty
+versionInfo:
+  versionCode: '644'
+  versionName: 2.103.8

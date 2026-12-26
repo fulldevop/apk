@@ -1,0 +1,87 @@
+.class public final Lcom/ironsource/adqualitysdk/sdk/i/າ;
+.super Lcom/ironsource/adqualitysdk/sdk/i/ﾋ;
+.source "SourceFile"
+
+
+# instance fields
+.field public final ﱡ:Ljava/util/ArrayList;
+
+.field public ﺙ:Z
+
+.field public ﻏ:I
+
+.field public ﻐ:Ljava/lang/Class;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
+
+    .line 1
+    const-string v0, "0H1eDqr+0MD/elIWp9Xb\n"
+
+    const-string v1, "lhQ7Ys66taY=\n"
+
+    invoke-static {v0, v1}, Lcom/ironsource/adqualitysdk/sdk/StringFog;->decrypt(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 1
+
+    .line 1
+    invoke-direct {p0}, Lcom/ironsource/adqualitysdk/sdk/i/ﾋ;-><init>()V
+
+    .line 2
+    new-instance v0, Ljava/util/ArrayList;
+
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    iput-object v0, p0, Lcom/ironsource/adqualitysdk/sdk/i/າ;->ﱡ:Ljava/util/ArrayList;
+
+    .line 3
+    invoke-virtual {p0}, Lcom/ironsource/adqualitysdk/sdk/i/າ;->ﾒ()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ﾒ()V
+    .locals 2
+
+    const/4 v0, 0x0
+
+    .line 1
+    iput v0, p0, Lcom/ironsource/adqualitysdk/sdk/i/ﾋ;->ｋ:I
+
+    .line 2
+    iput v0, p0, Lcom/ironsource/adqualitysdk/sdk/i/ﾋ;->ﻛ:I
+
+    .line 3
+    iput-boolean v0, p0, Lcom/ironsource/adqualitysdk/sdk/i/ﾋ;->ﾒ:Z
+
+    .line 4
+    iput v0, p0, Lcom/ironsource/adqualitysdk/sdk/i/ﾋ;->ﾇ:I
+
+    const/4 v1, 0x0
+
+    .line 5
+    iput-object v1, p0, Lcom/ironsource/adqualitysdk/sdk/i/າ;->ﻐ:Ljava/lang/Class;
+
+    .line 6
+    iput v0, p0, Lcom/ironsource/adqualitysdk/sdk/i/າ;->ﻏ:I
+
+    const/4 v0, 0x1
+
+    .line 7
+    iput-boolean v0, p0, Lcom/ironsource/adqualitysdk/sdk/i/າ;->ﺙ:Z
+
+    .line 8
+    iget-object v0, p0, Lcom/ironsource/adqualitysdk/sdk/i/າ;->ﱡ:Ljava/util/ArrayList;
+
+    invoke-virtual {v0}, Ljava/util/ArrayList;->clear()V
+
+    return-void
+.end method

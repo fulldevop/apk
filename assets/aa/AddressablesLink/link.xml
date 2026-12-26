@@ -1,0 +1,715 @@
+<linker>
+  <assembly fullname="Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="AccountDeleter" preserve="all" />
+    <type fullname="AchievementHolder" preserve="all" />
+    <type fullname="ActiveStateEvents" preserve="all" />
+    <type fullname="AddressableImage" preserve="all" />
+    <type fullname="AddressableSceneLoader" preserve="all" />
+    <type fullname="AddressableSkeletonGraphic" preserve="all" />
+    <type fullname="AdventCalendar" preserve="all" />
+    <type fullname="AllowDownloadView" preserve="all" />
+    <type fullname="AnniversaryReward" preserve="all" />
+    <type fullname="AppCloser" preserve="all" />
+    <type fullname="AppearanceImage" preserve="all" />
+    <type fullname="AppearanceImageCutscene" preserve="all" />
+    <type fullname="AppearancePart" preserve="all" />
+    <type fullname="AppearanceRewardItem" preserve="all" />
+    <type fullname="AppearanceSpine" preserve="all" />
+    <type fullname="AppGameConnector" preserve="all" />
+    <type fullname="Application_Custom.AchievementView" preserve="all" />
+    <type fullname="Application_Custom.CardBoardConfig" preserve="all" />
+    <type fullname="Application_Custom.CardView" preserve="all" />
+    <type fullname="Application_Custom.DataSource_PlayerCards" preserve="all" />
+    <type fullname="Application_Custom.GalleryImageView" preserve="all" />
+    <type fullname="Application_Custom.ListView_Cards" preserve="all" />
+    <type fullname="Application_Custom.MenuController" preserve="all" />
+    <type fullname="Application_Custom.MenuWindow" preserve="all" />
+    <type fullname="Application_Custom.SkinPreviewDataView" preserve="all" />
+    <type fullname="Application_Custom.StoryDataView" preserve="all" />
+    <type fullname="ApplicationPurchaseHandler" preserve="all" />
+    <type fullname="ApplicationSceneLoader" preserve="all" />
+    <type fullname="AppMusicSelector" preserve="all" />
+    <type fullname="AppNotifier" preserve="all" />
+    <type fullname="AppNotifierEvent" preserve="all" />
+    <type fullname="ArrowController" preserve="all" />
+    <type fullname="AttPermissionRequest" preserve="all" />
+    <type fullname="AudioMixerToggle" preserve="all" />
+    <type fullname="AuthenticationFacebook" preserve="all" />
+    <type fullname="AuthenticationSceneManager" preserve="all" />
+    <type fullname="BalanceView" preserve="all" />
+    <type fullname="BinaryLoadException" preserve="all" />
+    <type fullname="ButtonCooldown" preserve="all" />
+    <type fullname="CacheCleaner" preserve="all" />
+    <type fullname="CanvasGroupAlphaToggler" preserve="all" />
+    <type fullname="CardHolder" preserve="all" />
+    <type fullname="Challenge" preserve="all" />
+    <type fullname="CharacteristicHolder" preserve="all" />
+    <type fullname="ClickerMinigame" preserve="all" />
+    <type fullname="ClickFX" preserve="all" />
+    <type fullname="CloudCodeSettings" preserve="all" />
+    <type fullname="CodeReceiver" preserve="all" />
+    <type fullname="ColoredAppearancePart" preserve="all" />
+    <type fullname="ConditionImage" preserve="all" />
+    <type fullname="ConditionSpine" preserve="all" />
+    <type fullname="CurrencyRewardItem" preserve="all" />
+    <type fullname="DailyInfoView" preserve="all" />
+    <type fullname="DailyReward" preserve="all" />
+    <type fullname="DailyRewardView" preserve="all" />
+    <type fullname="DataSource_PlayerAchievements" preserve="all" />
+    <type fullname="DataSource_PlayerGalleryImage" preserve="all" />
+    <type fullname="DataSource_PlayerSkinPreviewData" preserve="all" />
+    <type fullname="DataSource_PlayerStories" preserve="all" />
+    <type fullname="DataUpdater" preserve="all" />
+    <type fullname="DelegateTimer" preserve="all" />
+    <type fullname="DirectSceneLoad" preserve="all" />
+    <type fullname="DoubleAppearancePart" preserve="all" />
+    <type fullname="DoubleRacePartChangeable" preserve="all" />
+    <type fullname="ErrorView" preserve="all" />
+    <type fullname="FreeEventSender" preserve="all" />
+    <type fullname="Fungus.Block" preserve="all" />
+    <type fullname="Fungus.Call" preserve="all" />
+    <type fullname="Fungus.Comment" preserve="all" />
+    <type fullname="Fungus.Else" preserve="all" />
+    <type fullname="Fungus.End" preserve="all" />
+    <type fullname="Fungus.FadeScreen" preserve="all" />
+    <type fullname="Fungus.Flowchart" preserve="all" />
+    <type fullname="Fungus.FungusState" preserve="all" />
+    <type fullname="Fungus.SetActive" preserve="all" />
+    <type fullname="Fungus.SetUIImage" preserve="all" />
+    <type fullname="Fungus.ShakeCamera" preserve="all" />
+    <type fullname="Fungus.Wait" preserve="all" />
+    <type fullname="Fungus.Writer" preserve="all" />
+    <type fullname="Fungus.WriterAudio" preserve="all" />
+    <type fullname="GachaConfig" preserve="all" />
+    <type fullname="GachaRewardWindow" preserve="all" />
+    <type fullname="GachaSystem" preserve="all" />
+    <type fullname="GalleryImageHolder" preserve="all" />
+    <type fullname="GalleryImageViewer" preserve="all" />
+    <type fullname="Game.Scripts.Commands.Shake" preserve="all" />
+    <type fullname="Game.Scripts.Commands.StopShake" preserve="all" />
+    <type fullname="GameObjectArrayInstantiator" preserve="all" />
+    <type fullname="GameOperations.CurrencyHudView" preserve="all" />
+    <type fullname="GameOperations.EconomyManager" preserve="all" />
+    <type fullname="GameOperations.InventoryHudView" preserve="all" />
+    <type fullname="GameOperations.RefillManager" preserve="all" />
+    <type fullname="GlossaryData" preserve="all" />
+    <type fullname="IAPButtonCopycat" preserve="all" />
+    <type fullname="IAPHandler" preserve="all" />
+    <type fullname="InitializationManager" preserve="all" />
+    <type fullname="InventoryHolder" preserve="all" />
+    <type fullname="InventoryItem" preserve="all" />
+    <type fullname="LanguageChanger" preserve="all" />
+    <type fullname="LanguageRemover" preserve="all" />
+    <type fullname="LimitedOfferPopup" preserve="all" />
+    <type fullname="LimitedOfferTimer" preserve="all" />
+    <type fullname="LinkListener" preserve="all" />
+    <type fullname="ListView_AchievementProgress" preserve="all" />
+    <type fullname="ListView_GalleryImage" preserve="all" />
+    <type fullname="ListView_SkinPreviewData" preserve="all" />
+    <type fullname="ListView_StoryData" preserve="all" />
+    <type fullname="LocalizationConfigData" preserve="all" />
+    <type fullname="LocalizationInitializer" preserve="all" />
+    <type fullname="LocalSceneLoader" preserve="all" />
+    <type fullname="MediationManager" preserve="all" />
+    <type fullname="NotificationData" preserve="all" />
+    <type fullname="NotificationToggle" preserve="all" />
+    <type fullname="NotifyView" preserve="all" />
+    <type fullname="ObjectRepresenterValueCatcher" preserve="all" />
+    <type fullname="OneTimeOffer" preserve="all" />
+    <type fullname="OpenURLBehaviour" preserve="all" />
+    <type fullname="PlayTimeHandler" preserve="all" />
+    <type fullname="PremiumAppearancePart" preserve="all" />
+    <type fullname="ProfileCustomizationPart" preserve="all" />
+    <type fullname="ProfileCustomizationReverter" preserve="all" />
+    <type fullname="ProfileCustomizer" preserve="all" />
+    <type fullname="PromoCodeHandler" preserve="all" />
+    <type fullname="PurchaseKeySpine" preserve="all" />
+    <type fullname="RaceImage" preserve="all" />
+    <type fullname="RacePartChangeable" preserve="all" />
+    <type fullname="RaceSpine" preserve="all" />
+    <type fullname="RandomizeParticleTransform" preserve="all" />
+    <type fullname="RateEpisode" preserve="all" />
+    <type fullname="RelationCharacterViewer" preserve="all" />
+    <type fullname="RemoteSceneLoader" preserve="all" />
+    <type fullname="ResetEpisodeForNobody" preserve="all" />
+    <type fullname="ResetStoryBehaviour" preserve="all" />
+    <type fullname="RewardWindow" preserve="all" />
+    <type fullname="SaveOnExit" preserve="all" />
+    <type fullname="SaveProfileName" preserve="all" />
+    <type fullname="SceneCloser" preserve="all" />
+    <type fullname="SeriesSkipper" preserve="all" />
+    <type fullname="SeriousChoiceEvents" preserve="all" />
+    <type fullname="SeriousChoiceImage" preserve="all" />
+    <type fullname="SeriousChoiceSpine" preserve="all" />
+    <type fullname="SettingsManager" preserve="all" />
+    <type fullname="SettingsWindow" preserve="all" />
+    <type fullname="ShopItemViewer" preserve="all" />
+    <type fullname="SkinShopCatalog" preserve="all" />
+    <type fullname="SkinShopController" preserve="all" />
+    <type fullname="SkinShopData" preserve="all" />
+    <type fullname="SoDatabaseList" preserve="all" />
+    <type fullname="SpineTextureSwapper" preserve="all" />
+    <type fullname="StoryCollectionScriptable" preserve="all" />
+    <type fullname="StoryIntro" preserve="all" />
+    <type fullname="StoryPurchaseHandler" preserve="all" />
+    <type fullname="StoryScriptable" preserve="all" />
+    <type fullname="SupportLinker" preserve="all" />
+    <type fullname="SwipeHandler" preserve="all" />
+    <type fullname="SwipeHandlerPro" preserve="all" />
+    <type fullname="TestUnlockAll" preserve="all" />
+    <type fullname="TextureSizeUpdater" preserve="all" />
+    <type fullname="TrailImageBoundsSync" preserve="all" />
+    <type fullname="TripleAppearancePart" preserve="all" />
+    <type fullname="UICyrcleLoader" preserve="all" />
+    <type fullname="UnityEngine.UI.AnchorFitter" preserve="all" />
+    <type fullname="VerificationRemover" preserve="all" />
+    <type fullname="VipPurchaseGuard" preserve="all" />
+    <type fullname="VipSubscriptionManager" preserve="all" />
+    <type fullname="VNGame.Commands.AddCharacteristic" preserve="all" />
+    <type fullname="VNGame.Commands.AddInAppEvent" preserve="all" />
+    <type fullname="VNGame.Commands.AnimateImages" preserve="all" />
+    <type fullname="VNGame.Commands.AppearanceCondition" preserve="all" />
+    <type fullname="VNGame.Commands.AttachmentPhone" preserve="all" />
+    <type fullname="VNGame.Commands.CallCondition" preserve="all" />
+    <type fullname="VNGame.Commands.ChangeBackgroundColor" preserve="all" />
+    <type fullname="VNGame.Commands.ChangeCharacterColor" preserve="all" />
+    <type fullname="VNGame.Commands.ChangeCharacterName" preserve="all" />
+    <type fullname="VNGame.Commands.ChangeImageColor" preserve="all" />
+    <type fullname="VNGame.Commands.ChangeProfileCustomization" preserve="all" />
+    <type fullname="VNGame.Commands.ChangeRelationPoints" preserve="all" />
+    <type fullname="VNGame.Commands.ChangeSpineAnimation" preserve="all" />
+    <type fullname="VNGame.Commands.ChangeSpineColor" preserve="all" />
+    <type fullname="VNGame.Commands.ChangeTimeScale" preserve="all" />
+    <type fullname="VNGame.Commands.CharacteristicCondition" preserve="all" />
+    <type fullname="VNGame.Commands.CharacterNameCondition" preserve="all" />
+    <type fullname="VNGame.Commands.Choices" preserve="all" />
+    <type fullname="VNGame.Commands.ChoicesPhone" preserve="all" />
+    <type fullname="VNGame.Commands.ClearPhone" preserve="all" />
+    <type fullname="VNGame.Commands.ClickerChallenge" preserve="all" />
+    <type fullname="VNGame.Commands.CompleteSeries" preserve="all" />
+    <type fullname="VNGame.Commands.CompleteSeriesFake" preserve="all" />
+    <type fullname="VNGame.Commands.CopyAppearancePart" preserve="all" />
+    <type fullname="VNGame.Commands.CopyHeroName" preserve="all" />
+    <type fullname="VNGame.Commands.CutScene" preserve="all" />
+    <type fullname="VNGame.Commands.CutSceneCondition" preserve="all" />
+    <type fullname="VNGame.Commands.CutSceneRace" preserve="all" />
+    <type fullname="VNGame.Commands.DirectionSwipeChallenge" preserve="all" />
+    <type fullname="VNGame.Commands.EndRoute" preserve="all" />
+    <type fullname="VNGame.Commands.EpisodePurchasedTypeCondition" preserve="all" />
+    <type fullname="VNGame.Commands.FakeRelation" preserve="all" />
+    <type fullname="VNGame.Commands.FakeStat" preserve="all" />
+    <type fullname="VNGame.Commands.FlipObject" preserve="all" />
+    <type fullname="VNGame.Commands.GetAchievement" preserve="all" />
+    <type fullname="VNGame.Commands.GetCard" preserve="all" />
+    <type fullname="VNGame.Commands.GetItem" preserve="all" />
+    <type fullname="VNGame.Commands.GiveInventoryItem" preserve="all" />
+    <type fullname="VNGame.Commands.HidePhone" preserve="all" />
+    <type fullname="VNGame.Commands.InvokeUnityEvent" preserve="all" />
+    <type fullname="VNGame.Commands.LanguageCondition" preserve="all" />
+    <type fullname="VNGame.Commands.MoveBackgroundPosition" preserve="all" />
+    <type fullname="VNGame.Commands.MultipleChoice" preserve="all" />
+    <type fullname="VNGame.Commands.MuteSoundVolume" preserve="all" />
+    <type fullname="VNGame.Commands.Notify" preserve="all" />
+    <type fullname="VNGame.Commands.NotifyCharacteristic" preserve="all" />
+    <type fullname="VNGame.Commands.OpenAbilityDistribution" preserve="all" />
+    <type fullname="VNGame.Commands.OpenFakeWardrobe" preserve="all" />
+    <type fullname="VNGame.Commands.OpenWardrobe" preserve="all" />
+    <type fullname="VNGame.Commands.OrientationCondition" preserve="all" />
+    <type fullname="VNGame.Commands.PassageCondition" preserve="all" />
+    <type fullname="VNGame.Commands.PlayAnimation" preserve="all" />
+    <type fullname="VNGame.Commands.PlayCinematic" preserve="all" />
+    <type fullname="VNGame.Commands.PlayMusic" preserve="all" />
+    <type fullname="VNGame.Commands.PlayMusicWithSubtitles" preserve="all" />
+    <type fullname="VNGame.Commands.PlayParticleSystem" preserve="all" />
+    <type fullname="VNGame.Commands.PlaySay" preserve="all" />
+    <type fullname="VNGame.Commands.PlaySound" preserve="all" />
+    <type fullname="VNGame.Commands.PremiumCondition" preserve="all" />
+    <type fullname="VNGame.Commands.RaceCondition" preserve="all" />
+    <type fullname="VNGame.Commands.RandomCondition" preserve="all" />
+    <type fullname="VNGame.Commands.RelationCondition" preserve="all" />
+    <type fullname="VNGame.Commands.RelationStatusCondition" preserve="all" />
+    <type fullname="VNGame.Commands.RemovePart" preserve="all" />
+    <type fullname="VNGame.Commands.ReplaceCharacterName" preserve="all" />
+    <type fullname="VNGame.Commands.RollDice" preserve="all" />
+    <type fullname="VNGame.Commands.Say" preserve="all" />
+    <type fullname="VNGame.Commands.SayPhone" preserve="all" />
+    <type fullname="VNGame.Commands.SendSceneEvent" preserve="all" />
+    <type fullname="VNGame.Commands.SeriousChoice" preserve="all" />
+    <type fullname="VNGame.Commands.SeriousChoiceCondition" preserve="all" />
+    <type fullname="VNGame.Commands.SetAudioFilter" preserve="all" />
+    <type fullname="VNGame.Commands.SetBackground" preserve="all" />
+    <type fullname="VNGame.Commands.SetBackgroundPro" preserve="all" />
+    <type fullname="VNGame.Commands.SetButtonState" preserve="all" />
+    <type fullname="VNGame.Commands.SetCharacterStatus" preserve="all" />
+    <type fullname="VNGame.Commands.SetGlossaryEntry" preserve="all" />
+    <type fullname="VNGame.Commands.SetHeroName" preserve="all" />
+    <type fullname="VNGame.Commands.SetMaterial" preserve="all" />
+    <type fullname="VNGame.Commands.SetMusicVolume" preserve="all" />
+    <type fullname="VNGame.Commands.SetPart" preserve="all" />
+    <type fullname="VNGame.Commands.SetRawImageMaterialProperties" preserve="all" />
+    <type fullname="VNGame.Commands.SetSuit" preserve="all" />
+    <type fullname="VNGame.Commands.ShowNewsPhone" preserve="all" />
+    <type fullname="VNGame.Commands.SimpleCondition" preserve="all" />
+    <type fullname="VNGame.Commands.StatWardrobe" preserve="all" />
+    <type fullname="VNGame.Commands.SwipeChallenge" preserve="all" />
+    <type fullname="VNGame.Commands.TimerChoice" preserve="all" />
+    <type fullname="VNGame.Commands.TransferCharacteristic" preserve="all" />
+    <type fullname="VNGame.Commands.TransferRelation" preserve="all" />
+    <type fullname="VNGame.Commands.UnlockAppMusic" preserve="all" />
+    <type fullname="VNGame.Commands.UnlockInventorySlots" preserve="all" />
+    <type fullname="VNGame.Commands.WaitForInput" preserve="all" />
+    <type fullname="VNGame.Commands.ZoomBackground" preserve="all" />
+    <type fullname="VNGame.Components.AbilityDistributionDisplayer" preserve="all" />
+    <type fullname="VNGame.Components.AchievementDisplayer" preserve="all" />
+    <type fullname="VNGame.Components.AchievementDisplayerInstaller" preserve="all" />
+    <type fullname="VNGame.Components.AddressableDataQueueable" preserve="all" />
+    <type fullname="VNGame.Components.AlphaAnimator" preserve="all" />
+    <type fullname="VNGame.Components.AppearanceGroup" preserve="all" />
+    <type fullname="VNGame.Components.BackgroundInstaller" preserve="all" />
+    <type fullname="VNGame.Components.BackgroundMover" preserve="all" />
+    <type fullname="VNGame.Components.BackgroundPro" preserve="all" />
+    <type fullname="VNGame.Components.BackgroundView" preserve="all" />
+    <type fullname="VNGame.Components.ButtonClickSimulator" preserve="all" />
+    <type fullname="VNGame.Components.CallPathRecorder" preserve="all" />
+    <type fullname="VNGame.Components.CharacterAppearanceSaver" preserve="all" />
+    <type fullname="VNGame.Components.CharacteristicBehaviour" preserve="all" />
+    <type fullname="VNGame.Components.CharacteristicCounterView" preserve="all" />
+    <type fullname="VNGame.Components.CharacteristicDialogText" preserve="all" />
+    <type fullname="VNGame.Components.CharacteristicDialogWindow" preserve="all" />
+    <type fullname="VNGame.Components.CharacteristicDialogWindowList" preserve="all" />
+    <type fullname="VNGame.Components.CharacteristicDoubleFillView" preserve="all" />
+    <type fullname="VNGame.Components.CharacteristicFillView" preserve="all" />
+    <type fullname="VNGame.Components.CharacteristicIndicator" preserve="all" />
+    <type fullname="VNGame.Components.CharacteristicList" preserve="all" />
+    <type fullname="VNGame.Components.CharacteristicSegmentView" preserve="all" />
+    <type fullname="VNGame.Components.CharacteristicStatistic" preserve="all" />
+    <type fullname="VNGame.Components.CharacteristicUpgradeController" preserve="all" />
+    <type fullname="VNGame.Components.CharacteristicUpgradeRow" preserve="all" />
+    <type fullname="VNGame.Components.CharacteristicValueView" preserve="all" />
+    <type fullname="VNGame.Components.CharacterList" preserve="all" />
+    <type fullname="VNGame.Components.ChoiceSimulator" preserve="all" />
+    <type fullname="VNGame.Components.CinematicPanel" preserve="all" />
+    <type fullname="VNGame.Components.ClipboardGetter" preserve="all" />
+    <type fullname="VNGame.Components.ColorChanger" preserve="all" />
+    <type fullname="VNGame.Components.ColoredPartView" preserve="all" />
+    <type fullname="VNGame.Components.CommentView" preserve="all" />
+    <type fullname="VNGame.Components.CurrencyStatisticView" preserve="all" />
+    <type fullname="VNGame.Components.CurrentStatisticView" preserve="all" />
+    <type fullname="VNGame.Components.CustomAnimator" preserve="all" />
+    <type fullname="VNGame.Components.DefaultSceneInstaller" preserve="all" />
+    <type fullname="VNGame.Components.DeltaStatisticView" preserve="all" />
+    <type fullname="VNGame.Components.DialogImageHeight" preserve="all" />
+    <type fullname="VNGame.Components.DialogText" preserve="all" />
+    <type fullname="VNGame.Components.DialogWindow" preserve="all" />
+    <type fullname="VNGame.Components.DialogWindowList" preserve="all" />
+    <type fullname="VNGame.Components.DiceController" preserve="all" />
+    <type fullname="VNGame.Components.DiceDisplayer" preserve="all" />
+    <type fullname="VNGame.Components.DoubleFillCharacteristicView" preserve="all" />
+    <type fullname="VNGame.Components.EmptyCharacter" preserve="all" />
+    <type fullname="VNGame.Components.EmptyHandler" preserve="all" />
+    <type fullname="VNGame.Components.EmptyVisualElement" preserve="all" />
+    <type fullname="VNGame.Components.FakeWardrobe" preserve="all" />
+    <type fullname="VNGame.Components.FillCharacteristicView" preserve="all" />
+    <type fullname="VNGame.Components.FlowchartLoader" preserve="all" />
+    <type fullname="VNGame.Components.GlossaryController" preserve="all" />
+    <type fullname="VNGame.Components.GlossaryElement" preserve="all" />
+    <type fullname="VNGame.Components.HeartsView" preserve="all" />
+    <type fullname="VNGame.Components.ImageElement" preserve="all" />
+    <type fullname="VNGame.Components.ImageRender" preserve="all" />
+    <type fullname="VNGame.Components.ImageSetter" preserve="all" />
+    <type fullname="VNGame.Components.ImageTransition" preserve="all" />
+    <type fullname="VNGame.Components.InputModuleInstaller" preserve="all" />
+    <type fullname="VNGame.Components.InventoryController" preserve="all" />
+    <type fullname="VNGame.Components.InventoryItemView" preserve="all" />
+    <type fullname="VNGame.Components.ItemDisplayerInstaller" preserve="all" />
+    <type fullname="VNGame.Components.LocalizateTMP_Text" preserve="all" />
+    <type fullname="VNGame.Components.LocalizationSystem.ImageLocalizer" preserve="all" />
+    <type fullname="VNGame.Components.LocalizationSystem.SpineLocalizer" preserve="all" />
+    <type fullname="VNGame.Components.LocalizationSystem.TextLocalizer" preserve="all" />
+    <type fullname="VNGame.Components.MainHero" preserve="all" />
+    <type fullname="VNGame.Components.MainHeroInstaller" preserve="all" />
+    <type fullname="VNGame.Components.MenuButton" preserve="all" />
+    <type fullname="VNGame.Components.MessageView" preserve="all" />
+    <type fullname="VNGame.Components.MinorCharacter" preserve="all" />
+    <type fullname="VNGame.Components.MusicPlayer" preserve="all" />
+    <type fullname="VNGame.Components.ObjectDisplayer" preserve="all" />
+    <type fullname="VNGame.Components.PanelInput" preserve="all" />
+    <type fullname="VNGame.Components.PartAnimatedView" preserve="all" />
+    <type fullname="VNGame.Components.PartView" preserve="all" />
+    <type fullname="VNGame.Components.Phone" preserve="all" />
+    <type fullname="VNGame.Components.PhoneNews" preserve="all" />
+    <type fullname="VNGame.Components.PlaySoundAdvancedSettings" preserve="all" />
+    <type fullname="VNGame.Components.PremiumDataSetterQueueable" preserve="all" />
+    <type fullname="VNGame.Components.PremiumIndicator" preserve="all" />
+    <type fullname="VNGame.Components.PremiumСurrencyStatistic" preserve="all" />
+    <type fullname="VNGame.Components.PreviewWardrobe" preserve="all" />
+    <type fullname="VNGame.Components.PromocodeUnlocker" preserve="all" />
+    <type fullname="VNGame.Components.PurchaseSelectionHandler" preserve="all" />
+    <type fullname="VNGame.Components.QueueStarter" preserve="all" />
+    <type fullname="VNGame.Components.RaceKeeper" preserve="all" />
+    <type fullname="VNGame.Components.RelationRepresentor" preserve="all" />
+    <type fullname="VNGame.Components.RelationView" preserve="all" />
+    <type fullname="VNGame.Components.SaveSlotPurchasableView" preserve="all" />
+    <type fullname="VNGame.Components.SaveSlotPurchaseController" preserve="all" />
+    <type fullname="VNGame.Components.SaveSlotsManager" preserve="all" />
+    <type fullname="VNGame.Components.SaveSlotView" preserve="all" />
+    <type fullname="VNGame.Components.SaveSystemQueueable" preserve="all" />
+    <type fullname="VNGame.Components.ScaleAnimator" preserve="all" />
+    <type fullname="VNGame.Components.SelectionMenu" preserve="all" />
+    <type fullname="VNGame.Components.SelectiveWardrobe" preserve="all" />
+    <type fullname="VNGame.Components.SelectiveWardrobeInstaller" preserve="all" />
+    <type fullname="VNGame.Components.SeriesStatisticsDisplayer" preserve="all" />
+    <type fullname="VNGame.Components.SeriesStatisticsDisplayerInstaller" preserve="all" />
+    <type fullname="VNGame.Components.SeriousChoicesRepository" preserve="all" />
+    <type fullname="VNGame.Components.SeriousChoicesRepositoryInstaller" preserve="all" />
+    <type fullname="VNGame.Components.SoundHandler" preserve="all" />
+    <type fullname="VNGame.Components.SoundPlayer" preserve="all" />
+    <type fullname="VNGame.Components.StatisticSegment" preserve="all" />
+    <type fullname="VNGame.Components.StringInput" preserve="all" />
+    <type fullname="VNGame.Components.StringInputInstaller" preserve="all" />
+    <type fullname="VNGame.Components.TextIndicator" preserve="all" />
+    <type fullname="VNGame.Components.TextSubstituter" preserve="all" />
+    <type fullname="VNGame.Components.Timer" preserve="all" />
+    <type fullname="VNGame.Components.TotalWardobeOpener" preserve="all" />
+    <type fullname="VNGame.Components.TotalWardrobe" preserve="all" />
+    <type fullname="VNGame.Components.TotalWardrobeInstaller" preserve="all" />
+    <type fullname="VNGame.Components.UIAudioInstaller" preserve="all" />
+    <type fullname="VNGame.Components.ValueIndicator" preserve="all" />
+    <type fullname="VNGame.Components.ValueSetter" preserve="all" />
+    <type fullname="VNGame.Components.WardrobeButton" preserve="all" />
+    <type fullname="VNGame.Components.WardrobeButtonFake" preserve="all" />
+    <type fullname="VNGame.Components.ZenjectQueue" preserve="all" />
+    <type fullname="VNGame.DevelopmentTool" preserve="all" />
+    <type fullname="VNGame.LoadingScreenChoice" preserve="all" />
+    <type fullname="VNGame.SaveSystem.GlobalDataLoader" preserve="all" />
+    <type fullname="VNGame.SaveSystem.SeriesSaver" preserve="all" />
+    <type fullname="VNGame.SaveSystem.Tools.SaveMigrationData" preserve="all" />
+    <type fullname="VNGame.ScenePurchaseHandler" preserve="all" />
+    <type fullname="VNGame.SeriesSaveQueue" preserve="all" />
+    <type fullname="VNGame.ServerSaveSynchronizerQueue" preserve="all" />
+    <type fullname="VNGame.SODataBaseInitializer" preserve="all" />
+    <type fullname="VNGame.Stories.MethodAndDeduction.CrimsonVeil" preserve="all" />
+    <type fullname="VNGame.StoryConfigData" preserve="all" />
+    <type fullname="VNGame.StoryDataSynchronizerQueue" preserve="all" />
+    <type fullname="VNGame.Structures.EmptyCharacterInfo" preserve="all" />
+    <type fullname="VNGame.Structures.MainHeroInfo" preserve="all" />
+    <type fullname="VNGame.Structures.MinorCharacterInfo" preserve="all" />
+    <type fullname="VNGame.Structures.PremiumSelectionData" preserve="all" />
+    <type fullname="VNGame.Structures.RacePart" preserve="all" />
+    <type fullname="VNGame.Structures.Races" preserve="all" />
+    <type fullname="VNGame.Structures.SeriousChoiceKey" preserve="all" />
+    <type fullname="VNGame.Structures.VisualCharacterInfo" preserve="all" />
+    <type fullname="VNGame.TestKit.TestId" preserve="all" />
+    <type fullname="VNGame.TestTools.BlockView" preserve="all" />
+    <type fullname="VNGame.TestTools.CharacteristicChanger" preserve="all" />
+    <type fullname="VNGame.TestTools.FlowTransfer" preserve="all" />
+    <type fullname="VNGame.TestTools.RelationChanger" preserve="all" />
+    <type fullname="VNGame.TestTools.SeriousChoicer" preserve="all" />
+    <type fullname="VNGame.TestTools.SpeedBooster" preserve="all" />
+    <type fullname="VNGame.TestTools.StatusChanger" preserve="all" />
+    <type fullname="VNGame.TestTools.ZoomScrollRect" preserve="all" />
+    <type fullname="YesNoModal" preserve="all" />
+    <type fullname="Addressable`1" preserve="nothing" serialized="true" />
+    <type fullname="AppearanceTypes" preserve="nothing" serialized="true" />
+    <type fullname="AtlasedSprite" preserve="nothing" serialized="true" />
+    <type fullname="Fungus.FloatData" preserve="nothing" serialized="true" />
+    <type fullname="GlossaryCategory" preserve="nothing" serialized="true" />
+    <type fullname="GlossaryEntry" preserve="nothing" serialized="true" />
+    <type fullname="PlotPilot.Model.PlotPilotEntity" preserve="nothing" serialized="true" />
+    <type fullname="SevenHearts.Application.Core.Models.Character" preserve="nothing" serialized="true" />
+    <type fullname="SevenHearts.Application.Core.Models.Characteristic" preserve="nothing" serialized="true" />
+    <type fullname="SevenHearts.Application.Core.Models.GalleryImage" preserve="nothing" serialized="true" />
+    <type fullname="SevenHearts.Application.Core.Models.GalleryObject" preserve="nothing" serialized="true" />
+    <type fullname="SevenHearts.Application.Core.Models.Relation" preserve="nothing" serialized="true" />
+    <type fullname="VNGame.Commands.SetBackgroundPro/FadeSettings" preserve="nothing" serialized="true" />
+    <type fullname="VNGame.Components.ObjectDisplayer/Text" preserve="nothing" serialized="true" />
+    <type fullname="VNGame.Components.SelectionMenu/IndicatorType" preserve="nothing" serialized="true" />
+    <type fullname="VNGame.Components.UnityEventFloat" preserve="nothing" serialized="true" />
+    <type fullname="VNGame.Commands.ReplaceCharacterName/CharacterData" preserve="nothing" serialized="true" />
+    <type fullname="VNGame.Commands.SetCharacterStatus/CharacterData" preserve="nothing" serialized="true" />
+    <type fullname="SevenHearts.Application.Core.Models.Achievement" preserve="nothing" serialized="true" />
+    <type fullname="Fungus.BooleanData" preserve="nothing" serialized="true" />
+    <type fullname="Fungus.GameObjectData" preserve="nothing" serialized="true" />
+    <type fullname="Direction" preserve="nothing" serialized="true" />
+    <type fullname="GameObjectArrayEvent" preserve="nothing" serialized="true" />
+    <type fullname="Language" preserve="nothing" serialized="true" />
+    <type fullname="VNGame.Commands.AnimateImages/ImageAnimationSettings" preserve="nothing" serialized="true" />
+    <type fullname="VNGame.Components.SoundFxSettings" preserve="nothing" serialized="true" />
+    <type fullname="GlossarySection" preserve="nothing" serialized="true" />
+    <type fullname="VNGame.AppearancePack" preserve="nothing" serialized="true" />
+    <type fullname="VNGame.AppearanceSuit" preserve="nothing" serialized="true" />
+    <type fullname="Colors" preserve="nothing" serialized="true" />
+    <type fullname="Suits" preserve="nothing" serialized="true" />
+    <type fullname="VNGame.Components.AppearancePartView/RectTransformData" preserve="nothing" serialized="true" />
+    <type fullname="VNGame.Commands.RawImageMaterialPropertyOverride" preserve="nothing" serialized="true" />
+    <type fullname="VNGame.Structures.StatWardrobePart" preserve="nothing" serialized="true" />
+    <type fullname="VNGame.Commands.PlayMusicWithSubtitles/SubtitleLine" preserve="nothing" serialized="true" />
+    <type fullname="VNGame.Components.CinematicFadeSettings" preserve="nothing" serialized="true" />
+    <type fullname="VNGame.Components.CinematicFadeTransition" preserve="nothing" serialized="true" />
+    <type fullname="VNGame.HeartsGradient" preserve="nothing" serialized="true" />
+    <type fullname="VNGame.Components.LocalizedCinematicVideo" preserve="nothing" serialized="true" />
+    <type fullname="DuplicateRewardCurrencyIcon" preserve="nothing" serialized="true" />
+    <type fullname="GachaShopSkinReveal" preserve="nothing" serialized="true" />
+    <type fullname="GachaShopSkinRevealSound" preserve="nothing" serialized="true" />
+    <type fullname="OneTimeOffer/OfferView" preserve="nothing" serialized="true" />
+    <type fullname="RewardsDataKeys/Reward" preserve="nothing" serialized="true" />
+    <type fullname="SkinShopCatalog/Entry" preserve="nothing" serialized="true" />
+    <type fullname="SkinShopController/CardPrefab" preserve="nothing" serialized="true" />
+    <type fullname="SkinShopController/Presentation" preserve="nothing" serialized="true" />
+    <type fullname="SevenHearts.Application.Core.Models.CoverHolder" preserve="nothing" serialized="true" />
+    <type fullname="SevenHearts.Application.Core.Models.Episode" preserve="nothing" serialized="true" />
+    <type fullname="SevenHearts.Application.Core.Models.IconData" preserve="nothing" serialized="true" />
+    <type fullname="SevenHearts.Application.Core.Models.Season" preserve="nothing" serialized="true" />
+    <type fullname="SevenHearts.Application.Core.Models.Story" preserve="nothing" serialized="true" />
+    <type fullname="SevenHearts.Application.Core.Models.CharacteristicCoverHolder" preserve="nothing" serialized="true" />
+    <type fullname="SevenHearts.Application.Core.Models.StatusCoverHolder" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="Assembly-CSharp-firstpass, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="CFX_AutoDestructShuriken" preserve="all" />
+  </assembly>
+  <assembly fullname="LeanGUI, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="Lean.Gui.LeanToggle" preserve="all" />
+  </assembly>
+  <assembly fullname="LeanTransition, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="Lean.Transition.LeanTransition" preserve="all" />
+    <type fullname="Lean.Transition.Method.LeanCanvasGroupAlpha" preserve="all" />
+    <type fullname="Lean.Transition.Method.LeanGameObjectSetActive" preserve="all" />
+    <type fullname="Lean.Transition.Method.LeanJoin" preserve="all" />
+    <type fullname="Lean.Transition.Method.LeanRectTransformAnchoredPosition_x" preserve="all" />
+    <type fullname="Lean.Transition.LeanPlayer" preserve="nothing" serialized="true" />
+    <type fullname="Lean.Transition.LeanPlayer/Entry" preserve="nothing" serialized="true" />
+    <type fullname="Lean.Transition.Method.LeanRectTransformAnchoredPosition_x/State" preserve="nothing" serialized="true" />
+    <type fullname="Lean.Transition.Method.LeanCanvasGroupAlpha/State" preserve="nothing" serialized="true" />
+    <type fullname="Lean.Transition.Method.LeanGameObjectSetActive/State" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="SimpleScrollSnap, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="DanielLochner.Assets.SimpleScrollSnap.Scale" preserve="all" />
+    <type fullname="DanielLochner.Assets.SimpleScrollSnap.SimpleScrollSnap" preserve="all" />
+    <type fullname="DanielLochner.Assets.SimpleScrollSnap.TranslateZ" preserve="all" />
+  </assembly>
+  <assembly fullname="spine-unity, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="Spine.Unity.SkeletonAnimation" preserve="all" />
+    <type fullname="Spine.Unity.SkeletonDataAsset" preserve="all" />
+    <type fullname="Spine.Unity.SkeletonGraphic" preserve="all" />
+    <type fullname="Spine.Unity.SkeletonRenderer" preserve="all" />
+    <type fullname="Spine.Unity.SkeletonSubmeshGraphic" preserve="all" />
+    <type fullname="Spine.Unity.SkeletonUtility" preserve="all" />
+    <type fullname="Spine.Unity.SpineAtlasAsset" preserve="all" />
+    <type fullname="Spine.Unity.BlendModeMaterials" preserve="nothing" serialized="true" />
+    <type fullname="Spine.Unity.MeshGenerator" preserve="nothing" serialized="true" />
+    <type fullname="Spine.Unity.MeshGenerator/Settings" preserve="nothing" serialized="true" />
+    <type fullname="Spine.Unity.SettingsTriState" preserve="nothing" serialized="true" />
+    <type fullname="Spine.Unity.BlendModeMaterials/ReplacementMaterial" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="Unity.Addressables, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" preserve="all">
+    <type fullname="UnityEngine.AddressableAssets.Addressables" preserve="all" />
+    <type fullname="UnityEngine.AddressableAssets.AssetReferenceT`1" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.AddressableAssets.AssetReference" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="Unity.Postprocessing.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Rendering.PostProcessing.Bloom" preserve="all" />
+    <type fullname="UnityEngine.Rendering.PostProcessing.PostProcessLayer" preserve="all" />
+    <type fullname="UnityEngine.Rendering.PostProcessing.PostProcessProfile" preserve="all" />
+    <type fullname="UnityEngine.Rendering.PostProcessing.PostProcessResources" preserve="all" />
+    <type fullname="UnityEngine.Rendering.PostProcessing.PostProcessVolume" preserve="all" />
+    <type fullname="UnityEngine.Rendering.PostProcessing.BoolParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.PostProcessing.ColorParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.PostProcessing.FastApproximateAntialiasing" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.PostProcessing.FloatParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.PostProcessing.Fog" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.PostProcessing.HistogramMonitor" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.PostProcessing.LightMeterMonitor" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.PostProcessing.PostProcessDebugLayer" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.PostProcessing.PostProcessDebugLayer/OverlaySettings" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.PostProcessing.PostProcessResources/ComputeShaders" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.PostProcessing.PostProcessResources/SMAALuts" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.PostProcessing.PostProcessResources/Shaders" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.PostProcessing.SubpixelMorphologicalAntialiasing" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.PostProcessing.TemporalAntialiasing" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.PostProcessing.TextureParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.PostProcessing.VectorscopeMonitor" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.PostProcessing.WaveformMonitor" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="Unity.Purchasing.Codeless, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Purchasing.CodelessIAPButton" preserve="all" />
+    <type fullname="UnityEngine.Purchasing.CodelessIAPButton/OnOrderConfirmedEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Purchasing.CodelessIAPButton/OnOrderDeferredEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Purchasing.CodelessIAPButton/OnOrderPendingEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Purchasing.CodelessIAPButton/OnProductFetchFailedEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Purchasing.CodelessIAPButton/OnProductFetchedEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Purchasing.CodelessIAPButton/OnPurchaseCompletedLegacyEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Purchasing.CodelessIAPButton/OnPurchaseFailedEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Purchasing.CodelessIAPButton/OnPurchaseFailedLegacyEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Purchasing.CodelessIAPButton/OnPurchaseFetchedEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Purchasing.CodelessIAPButton/OnTransactionsRestoredEvent" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="Unity.ResourceManager, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" preserve="all">
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.AssetBundleProvider" preserve="all" />
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.AtlasSpriteProvider" preserve="all" />
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.BundledAssetProvider" preserve="all" />
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.InstanceProvider" preserve="all" />
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.SceneProvider" preserve="all" />
+  </assembly>
+  <assembly fullname="Unity.TextMeshPro, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="TMPro.TextMeshProUGUI" preserve="all" />
+    <type fullname="TMPro.TMP_Dropdown" preserve="all" />
+    <type fullname="TMPro.TMP_FontAsset" preserve="all" />
+    <type fullname="TMPro.TMP_InputField" preserve="all" />
+    <type fullname="TMPro.TMP_Dropdown/DropdownEvent" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.TMP_Dropdown/OptionData" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.TMP_Dropdown/OptionDataList" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.TMP_InputField/OnChangeEvent" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.TMP_InputField/SelectionEvent" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.TMP_InputField/SubmitEvent" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.TMP_InputField/TextSelectionEvent" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.TMP_InputField/TouchScreenKeyboardEvent" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.VertexGradient" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.FaceInfo_Legacy" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.FontAssetCreationSettings" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.KerningTable" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.TMP_Character" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.TMP_FontFeatureTable" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.TMP_FontWeightPair" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.LigatureSubstitutionRecord" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="UnityEditor.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEditor.Audio.AudioMixerSnapshotController" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.AnimationModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Animation" preserve="all" />
+    <type fullname="UnityEngine.AnimationClip" preserve="all" />
+    <type fullname="UnityEngine.Animator" preserve="all" />
+    <type fullname="UnityEngine.AnimatorOverrideController" preserve="all" />
+    <type fullname="UnityEngine.RuntimeAnimatorController" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.AudioModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Audio.AudioMixer" preserve="all" />
+    <type fullname="UnityEngine.Audio.AudioMixerGroup" preserve="all" />
+    <type fullname="UnityEngine.AudioChorusFilter" preserve="all" />
+    <type fullname="UnityEngine.AudioClip" preserve="all" />
+    <type fullname="UnityEngine.AudioDistortionFilter" preserve="all" />
+    <type fullname="UnityEngine.AudioEchoFilter" preserve="all" />
+    <type fullname="UnityEngine.AudioHighPassFilter" preserve="all" />
+    <type fullname="UnityEngine.AudioListener" preserve="all" />
+    <type fullname="UnityEngine.AudioLowPassFilter" preserve="all" />
+    <type fullname="UnityEngine.AudioReverbFilter" preserve="all" />
+    <type fullname="UnityEngine.AudioSource" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Camera" preserve="all" />
+    <type fullname="UnityEngine.ComputeShader" preserve="all" />
+    <type fullname="UnityEngine.GameObject" preserve="all" />
+    <type fullname="UnityEngine.LightingSettings" preserve="all" />
+    <type fullname="UnityEngine.LightmapSettings" preserve="all" />
+    <type fullname="UnityEngine.Material" preserve="all" />
+    <type fullname="UnityEngine.Mesh" preserve="all" />
+    <type fullname="UnityEngine.MeshFilter" preserve="all" />
+    <type fullname="UnityEngine.MeshRenderer" preserve="all" />
+    <type fullname="UnityEngine.MonoBehaviour" preserve="all" />
+    <type fullname="UnityEngine.Object" preserve="all" />
+    <type fullname="UnityEngine.RectTransform" preserve="all" />
+    <type fullname="UnityEngine.RenderSettings" preserve="all" />
+    <type fullname="UnityEngine.RenderTexture" preserve="all" />
+    <type fullname="UnityEngine.Shader" preserve="all" />
+    <type fullname="UnityEngine.Sprite" preserve="all" />
+    <type fullname="UnityEngine.SpriteRenderer" preserve="all" />
+    <type fullname="UnityEngine.TextAsset" preserve="all" />
+    <type fullname="UnityEngine.Texture2D" preserve="all" />
+    <type fullname="UnityEngine.TrailRenderer" preserve="all" />
+    <type fullname="UnityEngine.Transform" preserve="all" />
+    <type fullname="UnityEngine.U2D.SpriteAtlas" preserve="all" />
+    <type fullname="UnityEngine.Color" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Events.PersistentCallGroup" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Vector4" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.DictionarySerialization/SerializedKeyValue`2" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Vector2" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Color32" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Events.ArgumentCache" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Events.PersistentListenerMode" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Events.UnityEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Events.UnityEvent`1" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Events.UnityEvent`2" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.LayerMask" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rect" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.RectOffset" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Vector2Int" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Vector3" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="UnityEngine.ParticleSystemModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.ParticleSystem" preserve="all" />
+    <type fullname="UnityEngine.ParticleSystemRenderer" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.SpriteMaskModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.SpriteMask" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.TextRenderingModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Font" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.EventSystems.EventSystem" preserve="all" />
+    <type fullname="UnityEngine.EventSystems.EventTrigger" preserve="all" />
+    <type fullname="UnityEngine.EventSystems.StandaloneInputModule" preserve="all" />
+    <type fullname="UnityEngine.UI.AspectRatioFitter" preserve="all" />
+    <type fullname="UnityEngine.UI.Button" preserve="all" />
+    <type fullname="UnityEngine.UI.CanvasScaler" preserve="all" />
+    <type fullname="UnityEngine.UI.ContentSizeFitter" preserve="all" />
+    <type fullname="UnityEngine.UI.GraphicRaycaster" preserve="all" />
+    <type fullname="UnityEngine.UI.GridLayoutGroup" preserve="all" />
+    <type fullname="UnityEngine.UI.HorizontalLayoutGroup" preserve="all" />
+    <type fullname="UnityEngine.UI.Image" preserve="all" />
+    <type fullname="UnityEngine.UI.LayoutElement" preserve="all" />
+    <type fullname="UnityEngine.UI.Mask" preserve="all" />
+    <type fullname="UnityEngine.UI.RawImage" preserve="all" />
+    <type fullname="UnityEngine.UI.RectMask2D" preserve="all" />
+    <type fullname="UnityEngine.UI.Scrollbar" preserve="all" />
+    <type fullname="UnityEngine.UI.ScrollRect" preserve="all" />
+    <type fullname="UnityEngine.UI.Shadow" preserve="all" />
+    <type fullname="UnityEngine.UI.Toggle" preserve="all" />
+    <type fullname="UnityEngine.UI.ToggleGroup" preserve="all" />
+    <type fullname="UnityEngine.UI.VerticalLayoutGroup" preserve="all" />
+    <type fullname="UnityEngine.UI.MaskableGraphic/CullStateChangedEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.AnimationTriggers" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.Button/ButtonClickedEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.ColorBlock" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.Navigation" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.ScrollRect/ScrollRectEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.Scrollbar/ScrollEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.SpriteState" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.Toggle/ToggleEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.EventSystems.EventTrigger/Entry" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.EventSystems.EventTrigger/TriggerEvent" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="UnityEngine.UIModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Canvas" preserve="all" />
+    <type fullname="UnityEngine.CanvasGroup" preserve="all" />
+    <type fullname="UnityEngine.CanvasRenderer" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.VideoModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Video.VideoClip" preserve="all" />
+    <type fullname="UnityEngine.Video.VideoPlayer" preserve="all" />
+  </assembly>
+  <assembly fullname="Zenject, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="Zenject.GameObjectContext" preserve="all" />
+    <type fullname="Zenject.SceneContext" preserve="all" />
+    <type fullname="Zenject.ZenjectStateMachineBehaviourAutoInjecter" preserve="all" />
+  </assembly>
+  <assembly fullname="SimpleInspectorAttributes">
+    <type fullname="DanielLochner.Assets.Margins" preserve="nothing" serialized="true" />
+    <type fullname="DanielLochner.Assets.MinMax" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="Sirenix.Serialization">
+    <type fullname="Sirenix.Serialization.SerializationData" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="Unity.Services.Economy">
+    <type fullname="Unity.Services.Economy.Model.Rewards" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="UnityEngine.TextCoreFontEngineModule">
+    <type fullname="UnityEngine.TextCore.FaceInfo" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.TextCore.Glyph" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.TextCore.GlyphMetrics" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.TextCore.GlyphRect" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.TextCore.LowLevel.GlyphAdjustmentRecord" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.TextCore.LowLevel.GlyphPairAdjustmentRecord" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.TextCore.LowLevel.GlyphValueRecord" preserve="nothing" serialized="true" />
+  </assembly>
+</linker>
